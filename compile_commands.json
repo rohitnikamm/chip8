@@ -1,0 +1,19 @@
+[
+  {
+    "file": "chip8.c",
+    "arguments": [
+      "gcc",
+      "chip8.c",
+      "-o",
+      "chip8",
+      "-std=c17",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/opt/homebrew/include/SDL2",
+      "-D_THREAD_SAFE"
+    ],
+    "directory": "/Users/rohitnikam/Developer/embedded-projects/chip8",
+    "output": "chip8"
+  }
+]
